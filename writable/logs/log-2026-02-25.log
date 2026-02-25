@@ -1,0 +1,94 @@
+ERROR - 2026-02-25 00:09:14 --> Error connecting to the database: No connection could be made because the target machine actively refused it
+CRITICAL - 2026-02-25 00:09:14 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+#0 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Database\BaseConnection.php(577): CodeIgniter\Database\BaseConnection->initialize()
+#1 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Controllers\Admin\User.php(20): CodeIgniter\BaseModel->findAll()
+#5 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(832): App\Controllers\Admin\User->index()
+#6 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\User))
+#7 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Pe...')
+#10 {main}
+CRITICAL - 2026-02-25 00:28:20 --> There is no data to update.
+#0 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+#1 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#2 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Controllers\Admin\User.php(95): CodeIgniter\Model->update('1', Array)
+#3 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(832): App\Controllers\Admin\User->restore('1')
+#4 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\User))
+#5 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Pe...')
+#8 {main}
+CRITICAL - 2026-02-25 00:39:54 --> There is no data to update.
+#0 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+#1 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#2 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Controllers\Admin\User.php(95): CodeIgniter\Model->update('1', Array)
+#3 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(832): App\Controllers\Admin\User->restore('1')
+#4 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\User))
+#5 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Pe...')
+#8 {main}
+CRITICAL - 2026-02-25 00:42:24 --> syntax error, unexpected single-quoted string "deleted_at", expecting "]"
+#0 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Foto 2020\\Pe...')
+#1 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\User...')
+#2 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Controllers\Admin\User.php(14): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\User...')
+#3 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(809): App\Controllers\Admin\User->__construct()
+#4 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Pe...')
+#8 {main}
+CRITICAL - 2026-02-25 00:51:22 --> Invalid file: admin/user.php
+#0 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/user.php')
+#1 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Common.php(1089): CodeIgniter\View\View->render('admin/user', Array, true)
+#2 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Controllers\Admin.php(34): view('admin/user')
+#3 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(832): App\Controllers\Admin->user('deletePermanent', '4')
+#4 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#5 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Pe...')
+#8 {main}
+CRITICAL - 2026-02-25 00:59:11 --> Invalid file: admin/tarif.php
+#0 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/tarif.php')
+#1 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Common.php(1089): CodeIgniter\View\View->render('admin/tarif', Array, true)
+#2 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Controllers\Admin.php(29): view('admin/tarif')
+#3 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(832): App\Controllers\Admin->tarif()
+#4 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#5 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Pe...')
+#8 {main}
+CRITICAL - 2026-02-25 01:13:34 --> Invalid file: admin/area.php
+#0 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/area.php')
+#1 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Common.php(1089): CodeIgniter\View\View->render('admin/area', Array, true)
+#2 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Controllers\Admin.php(14): view('admin/area')
+#3 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(832): App\Controllers\Admin->area()
+#4 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#5 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Pe...')
+#8 {main}
+ERROR - 2026-02-25 01:22:54 --> Unknown column 'merk' in 'field list'
+CRITICAL - 2026-02-25 01:26:56 --> Undefined array key "merk"
+#0 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Views\Admin\Kendaraan\index.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\Foto 2020\\Pe...', 36)
+#1 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\View\View.php(210): include('C:\\Foto 2020\\Pe...')
+#2 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Common.php(1089): CodeIgniter\View\View->render('Admin/Kendaraan...', Array, true)
+#4 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\app\Controllers\Admin\Kendaraan.php(21): view('Admin/Kendaraan...', Array)
+#5 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(832): App\Controllers\Admin\Kendaraan->index()
+#6 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Kendaraan))
+#7 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 C:\Foto 2020\Pengembangan Aplikasi Parkir\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Pe...')
+#10 {main}
+CRITICAL - 2026-02-25 08:33:40 --> Class "App\Models\TransaksiModel" not found
+#0 C:\Users\angel\Videos\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(809): App\Controllers\Petugas\Dashboard->__construct()
+#1 C:\Users\angel\Videos\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 C:\Users\angel\Videos\Pengembangan Aplikasi Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\Users\angel\Videos\Pengembangan Aplikasi Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\Users\angel\Videos\Pengembangan Aplikasi Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#5 {main}
